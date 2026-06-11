@@ -1,0 +1,297 @@
+:root {
+  color-scheme: light;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1877f2 0%, #0f53d6 45%, #0d409f 100%);
+  color: #af1212;
+}
+
+.app-shell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 32px;
+}
+
+.login-panel {
+  width: min(420px, 100%);
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.15);
+  padding: 40px;
+}
+
+.brand-area {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.brand-area h1 {
+  margin: 0;
+  font-size: clamp(3rem, 4vw, 4.5rem);
+  color: #1877f2;
+  letter-spacing: -0.08em;
+}
+
+.brand-area p {
+  margin: 16px auto 0;
+  max-width: 340px;
+  color: #1c1e21;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.login-form {
+  display: grid;
+  gap: 14px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 16px 14px;
+  border-radius: 8px;
+  border: 1px solid #dddfe2;
+  font-size: 0.98rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #1877f2;
+  box-shadow: 0 0 0 4px rgba(24, 119, 242, 0.12);
+}
+
+.login-form button[type='submit'] {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #1877f2;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-form button[type='submit']:hover {
+  background: #165fcc;
+}
+
+.message {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #e7f3ff;
+  color: #1a3f7a;
+  font-size: 0.95rem;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.actions a {
+  color: #1877f2;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.create-account {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #42b72a;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-account:hover {
+  background: #37a120;
+}
+
+.signup-panel {
+  width: min(960px, 100%);
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(340px, 1fr);
+  gap: 32px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.15);
+  padding: 40px;
+}
+
+@media (max-width: 860px) {
+  .signup-panel {
+    grid-template-columns: 1fr;
+    padding: 32px;
+  }
+}
+
+.signup-brand {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+}
+
+.signup-brand h1 {
+  margin: 0;
+  font-size: clamp(3rem, 4vw, 4.5rem);
+  color: #1877f2;
+  letter-spacing: -0.08em;
+}
+
+.signup-brand p {
+  margin: 0;
+  color: #1c1e21;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+.signup-card {
+  background: #f7f7f7;
+  border-radius: 18px;
+  padding: 32px;
+  display: grid;
+  gap: 18px;
+}
+
+.signup-card h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: #1c1e21;
+}
+
+.signup-card p {
+  margin: 0;
+  color: #4b4f56;
+  line-height: 1.6;
+}
+
+.signup-form {
+  display: grid;
+  gap: 14px;
+}
+
+.signup-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.signup-form .form-row input {
+  width: 100%;
+}
+
+.signup-form input,
+.signup-form select {
+  width: 100%;
+  padding: 16px 14px;
+  border-radius: 8px;
+  border: 1px solid #dddfe2;
+  font-size: 0.98rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background: white;
+}
+
+.signup-form input:focus,
+.signup-form select:focus {
+  outline: none;
+  border-color: #1877f2;
+  box-shadow: 0 0 0 4px rgba(24, 119, 242, 0.12);
+}
+
+.signup-form button[type='submit'] {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #42b72a;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.signup-form button[type='submit']:hover {
+  background: #37a120;
+}
+
+.signup-form .birthday-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.signup-form .gender-group {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.signup-form .gender-group label {
+  flex: 1 1 120px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.signup-form .gender-group input {
+  accent-color: #1877f2;
+}
+
+.signup-form .gender-group input:checked+span {
+  font-weight: 700;
+}
+
+.signup-form .gender-group input:checked {
+  border-color: #1877f2;
+}
+
+.signup-form .terms {
+  color: #606770;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.signup-form .terms a {
+  color: #1877f2;
+  text-decoration: none;
+}
+
+.signup-form .message {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #e7f3ff;
+  color: #1a3f7a;
+  font-size: 0.95rem;
+}
